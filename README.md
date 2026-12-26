@@ -11,21 +11,19 @@
 
 ### Standortanalyse
 **Gut geeignete Standorte für einen selbstorganisierten Stadtteilladen in Berlin-Spandau**
-
-Ziel der Standortanalyse ist es, potenzielle Standorte für einen selbstorganisierten Stadtteilladen in Berlin-Spandau zu identifizieren.
-
-Folgende Kriterien wurden gewählt:
-
-1.  **Soziale Benachteiligung:** MSS-Statusindex (SK) niedrig oder sehr niedrig - maximal 500 m Entfernung (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen, 2025: Monitoring Soziale Stadtentwicklung Berlin).
-    
-2.  **ÖPNV-Erreichbarkeit:** maximal 400 m Entfernung zu einer Haltestelle (Verkehrsverbund Berlin-Brandenburg, VBB: GTFS-Fahrplandaten).
-    
-3.  **Bestehende Stadtteilzentren:** mindestens 1.000 m Entfernung (Land Berlin: Open-Data-Datensatz der Stadtteilzentren und Nachbarschaftshäuser).
-    
-4.  **Jugendfreizeiteinrichtungen:** mindestens 800 m Entfernung (Land Berlin: Geodateninfrastruktur Berlin, Datensatz Jugendfreizeiteinrichtungen).
-    
-5.  **Bevölkerungsdichte:** Lage in einem dicht besiedelten Gebiet mit mindestens 5.000 Einwohner*innen/km² (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen: Einwohnerdichte Berlin 2025).
-    
-6.  **Räumliche Eingrenzung:** Bezirk Berlin-Spandau anhand der ALKIS-Bezirksgrenzen (Land Berlin: Geodateninfrastruktur Berlin).
-
 ![enter image description here](https://raw.githubusercontent.com/HerrQuaker/GIS/refs/heads/main/Stadtteilladen.png)
+
+Potenzielle Standorte für einen selbstorganisierten Stadtteilladen in Berlin-Spandau anhand folgenden Kriterien:
+
+
+1.  Soziale Benachteiligung: MSS-Statusindex (SK) niedrig oder sehr niedrig - maximal 500 m Entfernung (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen, 2025: Monitoring Soziale Stadtentwicklung Berlin).
+    
+2.  Gute Erreichbarkeit: Maximal 400 m Entfernung zu einer Haltestelle (Verkehrsverbund Berlin-Brandenburg, VBB: GTFS-Fahrplandaten).
+    
+3.  Stadtteilzentren mindestens 1.000 m entfernt (Land Berlin: Open-Data-Datensatz der Stadtteilzentren und Nachbarschaftshäuser).
+    
+4.  Jugendfreizeiteinrichtungen mindestens 800 m entfernt (Land Berlin: Geodateninfrastruktur Berlin, Datensatz Jugendfreizeiteinrichtungen).
+    
+5.  Lage in einem dicht besiedelten Gebiet mit mindestens 5.000 Einwohner:innen/km² (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen: Einwohnerdichte Berlin 2025).
+    
+6.  Innerhalb des Bezirk Berlin-Spandau (Land Berlin: Geodateninfrastruktur Berlin, ALKIS-Bezirksgrenzen).
