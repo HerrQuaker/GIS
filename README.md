@@ -10,10 +10,10 @@
 **Beschreibung:** Hier wurden die Einwohnerzahlen von 2019 den oben erläuterten LOR-Planungsräumen zugeordnet. Die erste Karte zeigt die Gesamtbevölkerung, die anderen drei die Bevölkerungsdichte (Einwohner pro km²). Dazu wurde mit dem Feldrechner die Flächeninhalte der verschiedenen Räume berechnet.  Die Daten wurden  in unterschiedliche Klassen (Jenks, Quantlien, gleiche Intervalle) eingeteilt, wodurch sich die Karten in ihrer Darstellung unterscheiden, da sich die Grenze der jeweilig eingefärbten Bereiche verschiebt. Es wird also ersichtlich, dass man sehr unterschiedliche Botschaften erzeugen kann, je nachdem, wie man etwas visuell darstellt.
 
 ### Standortanalyse
-**Gut geeignete Standorte für einen selbstorganisierten Stadtteilladen in Berlin-Spandau**
-![enter image description here](https://raw.githubusercontent.com/HerrQuaker/GIS/refs/heads/main/Stadtteilladen.png)
+**Gut geeignete Standorte für einen selbstorganisierten Stadtteilladen in Berlin**
+![enter image description here](https://github.com/HerrQuaker/GIS/blob/main/Stadtteilladen_Berlin.png?raw=true)
 
-Potenzielle Standorte für einen selbstorganisierten Stadtteilladen in Berlin-Spandau anhand folgenden Kriterien:
+Potenzielle Standorte für einen selbstorganisierten Stadtteilladen in Berlin anhand folgenden Kriterien:
 
 
 1.  Soziale Benachteiligung: MSS-Statusindex (SK) niedrig oder sehr niedrig - maximal 500 m Entfernung (Quelle: Berlin Open Data; Datensatz: Monitoring Soziale Stadtentwicklung (MSS) 2025 – WFS; https://daten.berlin.de/datensaetze/monitoring-soziale-stadtentwicklung-mss-2025-wfs-67692212)
