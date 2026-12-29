@@ -16,14 +16,14 @@
 Potenzielle Standorte für einen selbstorganisierten Stadtteilladen in Berlin-Spandau anhand folgenden Kriterien:
 
 
-1.  Soziale Benachteiligung: MSS-Statusindex (SK) niedrig oder sehr niedrig - maximal 500 m Entfernung (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen, 2025: Monitoring Soziale Stadtentwicklung Berlin).
+1.  Soziale Benachteiligung: MSS-Statusindex (SK) niedrig oder sehr niedrig - maximal 500 m Entfernung (Quelle: Berlin Open Data; Datensatz: Monitoring Soziale Stadtentwicklung (MSS) 2025 – WFS; https://daten.berlin.de/datensaetze/monitoring-soziale-stadtentwicklung-mss-2025-wfs-67692212)
     
-2.  Gute Erreichbarkeit: Maximal 400 m Entfernung zu einer Haltestelle (Verkehrsverbund Berlin-Brandenburg, VBB: GTFS-Fahrplandaten).
+3.  Gute Erreichbarkeit: Maximal 400 m Entfernung zu einer Haltestelle (Quelle: Berlin Open Data; Datensatz: VBB-Fahrplandaten via GTFS; https://daten.berlin.de/datensaetze/vbb-fahrplandaten-via-gtfs)
     
-3.  Stadtteilzentren mindestens 1.000 m entfernt (Land Berlin: Open-Data-Datensatz der Stadtteilzentren und Nachbarschaftshäuser).
+4.  Stadtteilzentren mindestens 1.000 m entfernt (Land Berlin: Open-Data-Datensatz der Stadtteilzentren und Nachbarschaftshäuser).
     
-4.  Jugendfreizeiteinrichtungen mindestens 800 m entfernt (Land Berlin: Geodateninfrastruktur Berlin, Datensatz Jugendfreizeiteinrichtungen).
+5.  Jugendfreizeiteinrichtungen mindestens 800 m entfernt (Land Berlin: Geodateninfrastruktur Berlin, Datensatz Jugendfreizeiteinrichtungen).
     
-5.  Lage in einem dicht besiedelten Gebiet mit mindestens 5.000 Einwohner:innen/km² (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen: Einwohnerdichte Berlin 2025).
+6.  Lage in einem dicht besiedelten Gebiet mit mindestens 5.000 Einwohner:innen/km² (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen: Einwohnerdichte Berlin 2025).
     
-6.  Innerhalb des Bezirk Berlin-Spandau (Land Berlin: Geodateninfrastruktur Berlin, ALKIS-Bezirksgrenzen).
+7.  Innerhalb des Bezirk Berlin-Spandau (Land Berlin: Geodateninfrastruktur Berlin, ALKIS-Bezirksgrenzen).
