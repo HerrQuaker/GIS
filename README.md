@@ -20,10 +20,10 @@ Potenzielle Standorte für einen selbstorganisierten Stadtteilladen in Berlin-Sp
     
 3.  Gute Erreichbarkeit: Maximal 400 m Entfernung zu einer Haltestelle (Quelle: Berlin Open Data; Datensatz: VBB-Fahrplandaten via GTFS; https://daten.berlin.de/datensaetze/vbb-fahrplandaten-via-gtfs)
     
-4.  Stadtteilzentren mindestens 1.000 m entfernt (Land Berlin: Open-Data-Datensatz der Stadtteilzentren und Nachbarschaftshäuser).
+4.  Stadtteilzentren mindestens 1.000 m entfernt (Quelle: Berlin.de; Datensatz: Liste aller Stadtteilzentren; https://www.berlin.de/sen/soziales/buergerschaftliches-engagement/stadtteilzentren/projektuebersicht/projektliste/?q=&bezirk%5B%5D=--+Alles+--&q_geo=&q_radius=100000&einrichtungsart%5B%5D=--+Alles+--&angebot%5B%5D=--+Alles+--&ipp=100#searchresults).
     
-5.  Jugendfreizeiteinrichtungen mindestens 800 m entfernt (Land Berlin: Geodateninfrastruktur Berlin, Datensatz Jugendfreizeiteinrichtungen).
+5.  Jugendfreizeiteinrichtungen mindestens 800 m entfernt (Quelle: GDI Berlin; Datensatz: Jugendfreizeiteinrichtungen; https://gdi.berlin.de/geonetwork/srv/ger/catalog.search#/metadata/66acf6d2-5180-4668-96e3-caf7c65d60cd).
     
-6.  Lage in einem dicht besiedelten Gebiet mit mindestens 5.000 Einwohner:innen/km² (Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen: Einwohnerdichte Berlin 2025).
+6.  Lage in einem dicht besiedelten Gebiet mit mindestens 5.000 Einwohner:innen/km² (Quelle: Berlin Open Data; Datensatz: Einwohnerdichte 2025 (Umweltatlas) – WFS; https://daten.berlin.de/datensaetze/einwohnerdichte-2025-umweltatlas-wfs-b2654f6b).
     
-7.  Innerhalb des Bezirk Berlin-Spandau (Land Berlin: Geodateninfrastruktur Berlin, ALKIS-Bezirksgrenzen).
+7.  Innerhalb des Bezirk Berlin-Spandau (Quelle: Berlin Open Data; ALKIS Berlin Bezirke - WFS; https://daten.berlin.de/datensaetze/alkis-berlin-bezirke-wfs-ced31d7d).
